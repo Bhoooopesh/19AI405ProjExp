@@ -172,7 +172,7 @@ Can solve different Sudoku puzzles by changing the input grid.
 
 ## 14. Output
 
-![Uploading image.png…]()
+<img width="423" height="356" alt="image" src="https://github.com/user-attachments/assets/92de81d8-a9f7-4077-b636-6bd33675546e" />
 
 ## 15. Conclusion
 
